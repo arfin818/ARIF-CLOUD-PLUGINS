@@ -1,4 +1,3 @@
-
 package com.example
 
 import com.lagradost.cloudstream3.MainAPI
@@ -11,9 +10,7 @@ class FilmyCab : MainAPI() {
     override var name = "FilmyCab"
 
     override val supportedTypes = setOf(TvType.Movie)
-
     override var lang = "en"
-
     override val hasMainPage = false
 
     override suspend fun search(query: String): List<SearchResponse> {
